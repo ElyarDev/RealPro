@@ -1,4 +1,6 @@
 import React from 'react'
+import heroImage from '../../assets/img/hero-img.png';
+import FullButton from './FullButton';
 
 const Hero = () => {
     return (
@@ -12,20 +14,19 @@ const Hero = () => {
                     </span>
 
                     <div className="hero__title-wrapper">
-                        <h1 class="heading-1 hero__title">
+                        <h1 className="heading-1 hero__title">
                             Find Your Next
                             Perfect Place
                         </h1>
                     </div>
 
-                    <button className="btn btn--full hero__btn">
-                        Explore More
-                    </button>
+                    <FullButton text='Explore More' />
 
                 </div>
 
                 <div className="hero__image-wrapper">
-                    <div class="hero__glow"></div>
+                    <div className="hero__glow"></div>
+                    <img src={heroImage} alt="" className='hero__img' />
                 </div>
 
             </div>

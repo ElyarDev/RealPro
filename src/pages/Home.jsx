@@ -1,8 +1,15 @@
 import React from 'react'
+import { Hero } from '../components'
+import ProductsContainer from '../components/ProductsContainer'
+import { useLoaderData } from 'react-router-dom';
 
 const Home = () => {
+    const properties = useLoaderData();
     return (
-        <div>Home</div>
+        <>
+            <Hero />
+            <ProductsContainer properties={properties} />
+        </>
     )
 }
 

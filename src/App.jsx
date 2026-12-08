@@ -3,6 +3,9 @@ import './App.css'
 import { RouterProvider, createBrowserRouter } from 'react-router-dom';
 import { About, ContactUs, Home, HomeLayout, Login, Signup } from './pages';
 
+// LOADERS
+import propertiesLoader from './loaders/propertiesLoader';
+
 const router = createBrowserRouter([
   {
     path: '/',
@@ -11,6 +14,7 @@ const router = createBrowserRouter([
       {
         index: true,
         element: <Home />,
+        loader: propertiesLoader,
       },
     ]
   }

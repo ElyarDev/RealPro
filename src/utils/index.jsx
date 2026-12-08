@@ -1,3 +1,7 @@
-import
+import axios from "axios";
 
-const productionUrl = '';
+const customFetch = axios.create({
+    baseURL: 'http://localhost:3000',
+});
+
+export default customFetch;
