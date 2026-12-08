@@ -1,0 +1,46 @@
+
+src/
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   └── fonts/
+│
+├── components/
+│   ├── common/
+│   ├── layout/
+│   ├── home/
+│   ├── property/
+│   ├── agent/
+│   ├── blog/
+│   └── shop/
+│
+├── layouts/
+│
+├── pages/
+│   ├── Home.jsx
+│   ├── About.jsx
+│   ├── Contact.jsx
+│   ├── Properties.jsx
+│   ├── PropertyDetails.jsx
+│   ├── Agents.jsx
+│   ├── Blog.jsx
+│   ├── BlogDetails.jsx
+│   ├── Shop.jsx
+│   ├── Cart.jsx
+│   ├── Checkout.jsx
+│   ├── SignIn.jsx
+│   ├── SignUp.jsx
+│   └── ForgotPassword.jsx
+│
+├── hooks/
+├── services/
+├── utils/
+│
+├── styles/
+│   ├── abstracts/
+│   ├── base/
+│   ├── components/
+│   └── pages/
+│
+├── App.jsx
+└── main.jsx

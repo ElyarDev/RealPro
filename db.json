@@ -1,0 +1,90 @@
+{
+    "properties": [
+        {
+            "id": "1",
+            "title": "Modern Luxury Villa",
+            "type": "Villa",
+            "status": "For Sale",
+            "price": 850000,
+            "address": "123 Sunset Boulevard",
+            "city": "Los Angeles",
+            "bedrooms": 4,
+            "bathrooms": 3,
+            "area": 280,
+            "description": "A beautiful modern villa with a spacious interior and a private garden.",
+            "image": "/images/property-1.jpg",
+            "featured": true,
+            "agentId": "1"
+        },
+        {
+            "id": "2",
+            "title": "Contemporary Family House",
+            "type": "House",
+            "status": "For Rent",
+            "price": 3500,
+            "address": "45 Green Street",
+            "city": "New York",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "area": 190,
+            "description": "A comfortable family house in a quiet neighborhood.",
+            "image": "/images/property-2.jpg",
+            "featured": true,
+            "agentId": "2"
+        },
+        {
+            "id": "3",
+            "title": "Minimalist Modern Apartment",
+            "type": "Apartment",
+            "status": "For Sale",
+            "price": 420000,
+            "address": "78 Central Avenue",
+            "city": "Chicago",
+            "bedrooms": 2,
+            "bathrooms": 2,
+            "area": 120,
+            "description": "A stylish apartment with modern architecture and great city views.",
+            "image": "/images/property-3.jpg",
+            "featured": false,
+            "agentId": "1"
+        }
+    ],
+    "agents": [
+        {
+            "id": "1",
+            "name": "John Smith",
+            "role": "Real Estate Agent",
+            "email": "john@example.com",
+            "phone": "+1 555 123 4567",
+            "image": "/images/agent-1.jpg"
+        },
+        {
+            "id": "2",
+            "name": "Sarah Johnson",
+            "role": "Property Consultant",
+            "email": "sarah@example.com",
+            "phone": "+1 555 987 6543",
+            "image": "/images/agent-2.jpg"
+        }
+    ],
+    "blogs": [
+        {
+            "id": "1",
+            "title": "How to Find Your Dream Home",
+            "category": "Real Estate",
+            "author": "John Smith",
+            "date": "2026-11-20",
+            "image": "/images/blog-1.jpg",
+            "description": "Discover useful tips for finding the perfect property."
+        },
+        {
+            "id": "2",
+            "title": "Modern Architecture Trends",
+            "category": "Architecture",
+            "author": "Sarah Johnson",
+            "date": "2026-11-25",
+            "image": "/images/blog-2.jpg",
+            "description": "Explore the latest trends in modern home design."
+        }
+    ]
+}
